@@ -4,7 +4,7 @@ A free, open-source engineering handbook for engineers who want to design, build
 
 ## Start here
 
-- [From Application to Docker to Kubernetes](01-devops-and-kubernetes/01-app-to-docker-to-kubernetes/README.md) — a starter hands-on container and orchestration lab.
+- [Docker: comprehensive engineering handbook](01-devops-and-kubernetes/01-docker/README.md) — container internals, networking, builds, Compose, security and hands-on labs.
 - [Contributing](CONTRIBUTING.md) — propose a topic, improve an explanation, or submit a reproducible lab.
 
 ## Engineering pillars
