@@ -12,7 +12,8 @@ Build, package, deploy, and operate applications reliably.
 
 ## Modules
 
-- [From Application to Docker to Kubernetes](01-app-to-docker-to-kubernetes/README.md) — starter lab.
+- [Docker](01-docker/README.md) — comprehensive handbook and labs.
+- [Kubernetes](02-kubernetes/README.md) — planned next module; starter manifest preserved.
 - Planned: DevOps home lab
 - Planned: CI/CD pipeline from scratch
 
