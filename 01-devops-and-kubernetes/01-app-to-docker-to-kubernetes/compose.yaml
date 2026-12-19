@@ -1,0 +1,6 @@
+services:
+  app:
+    image: engineering-library-demo:local
+    build: .
+    ports:
+      - "127.0.0.1:8080:8080"
